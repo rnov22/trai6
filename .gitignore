@@ -1,0 +1,70 @@
+# MacOS
+.DS_Store
+
+# Linux – Exclude Dolphin files (KDE File manager)
+.directory
+
+# KOTLIN
+.kotlin
+# IDEA
+.idea
+.idea/**
+# but keep VCS settings
+!.idea/vcs.xml
+# and JSON schemas
+!.idea/jsonSchemas.xml
+# and keep code style settings
+!.idea/codeStyles/**
+# and keep code templates
+!.idea/fileTemplates/**
+# Gradle with auto-import
+*.iml
+*.ipr
+
+# Properties
+project.properties
+local.properties
+
+# Android Studio Layout Inspector
+/captures/**
+
+# Gradle
+.gradle
+build
+
+# Gradle Profiler
+/gradle-user-home/*
+/gradle-profiler/*
+/profile-out*
+
+# Игнорируем сгенерированные файлы и пользовательские настройки egoist-плагина
+/configs/egoist/configuration-cache/*
+/configs/egoist/generated/*
+/configs/egoist/user-config/*
+/configs/egoist/config/user/*
+
+# Kibana
+# Игнорируем справочники, которые создаются автоматически и/или не нужны для Kibana
+/scripts/dictionaries/modules*.json
+/scripts/dictionaries/uiTestsPackages*.json
+
+# Crashlytics
+**/res/values/com_crashlytics_export_strings.xml
+**/crashlytics-build.properties
+
+# Misc
+Manifest.java
+R.java
+build-scan-link.txt
+
+/bak
+/out
+*/out
+/gen
+/bin
+/true
+*/gen/*
+*/tmp/*
+*/builds/*
+*/classes/*
+**/gen/**
